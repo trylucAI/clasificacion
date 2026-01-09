@@ -1,0 +1,44 @@
+# Archivos y carpetas del entorno local
+venv/
+.env
+*.env
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+
+# Archivos de configuración del editor
+.vscode/
+.idea/
+
+# Archivos de control de versiones
+.git
+.gitignore
+
+# Dependencias locales y metadatos
+*.egg-info/
+pip-wheel-metadata/
+*.sqlite3
+
+# Archivos de datos o salidas locales
+*.csv
+*.xlsx
+*.json
+*.zip
+*.pdf
+*.bak
+*.tmp
+
+# Carpeta de datos locales
+data/
+outputs/
+results/
+
+# Archivos de test
+.pytest_cache/
+.coverage
+htmlcov/
+
+# Docker
+Dockerfile
+docker-compose.yml

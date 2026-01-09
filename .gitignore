@@ -1,0 +1,46 @@
+# Entorno virtual
+venv/
+.env
+
+# Archivos de configuración sensibles
+*.env
+*.key
+*.pem
+
+# Archivos temporales y cachés
+__pycache__/
+*.py[cod]
+*.log
+*.sqlite3
+.DS_Store
+
+# Entornos y dependencias
+.env/
+.venv/
+*.egg-info/
+pip-wheel-metadata/
+site/
+
+# Archivos de desarrollo
+.idea/
+.vscode/
+*.swp
+
+# Archivos generados
+*.xlsx
+*.csv
+*.json
+*.zip
+*.pdf
+*.bak
+
+# FastAPI / Uvicorn
+*.db
+*.pid
+
+# Tests
+.coverage
+.pytest_cache/
+htmlcov/
+
+!.github/

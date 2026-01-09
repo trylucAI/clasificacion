@@ -1,0 +1,16 @@
+fastapi==0.115.6
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-dotenv==1.0.1
+
+# utilidades
+numpy==2.1.2
+
+# ML baseline (ligero)
+scikit-learn==1.5.2
+
+# embeddings (opcional, pero útil)
+sentence-transformers==3.0.1
+
+# si vas a guardar en Mongo después
+pymongo==4.8.0
